@@ -166,7 +166,7 @@ img { display:block; max-width:100%; height:auto; }
 
 #main-nav.open {
   position:absolute;
-  top:72px;
+  top:100%;
   left:0;
   right:0;
   background:var(--paper);
@@ -1260,13 +1260,16 @@ html[dir="rtl"] .hero-card::before { left:18px; right:auto; }
     flex-wrap:wrap;
     padding-block:10px;
   }
-  .language-switcher {
+  .site-header .language-switcher {
+    flex:0 0 100%;
+    order:1;
     flex-wrap:wrap;
-    justify-content:flex-end;
+    justify-content:flex-start;
   }
-  .language-switcher a {
-    font-size:.62rem!important;
-    padding:4px!important;
+  .site-header .language-switcher a {
+    display:inline-flex;
+    align-items:center;
+    min-height:32px;
   }
   .header-link {
     font-size:.71rem;
