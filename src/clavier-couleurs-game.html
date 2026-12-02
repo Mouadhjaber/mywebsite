@@ -258,11 +258,11 @@
 
   /* ---------- Formes ---------- */
   function speed() {
-    return Math.min(640, 190 + (state.level - 1) * 32);
+    return Math.min(360, 115 + (state.level - 1) * 18);
   }
 
   function spawnEvery() {
-    return Math.max(0.4, 1.02 - (state.level - 1) * 0.055);
+    return Math.max(0.85, 1.65 - (state.level - 1) * 0.07);
   }
 
   function spawn() {
