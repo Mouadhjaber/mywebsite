@@ -97,7 +97,6 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content" id="skip-to-content">انتقل إلى المحتوى</a>
   <header class="site-header">
     <div class="shell header-content">
       <a class="brand" href="/ar/" aria-label="الصفحة الرئيسية لمعاذ جابر">MJ<span>.</span></a>
@@ -249,13 +248,6 @@
   <script>
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.querySelector('#main-nav');
-  document.getElementById('skip-to-content').addEventListener('click', function (event) {
-    event.preventDefault();
-    var main = document.getElementById('main-content');
-    main.setAttribute('tabindex', '-1');
-    main.focus();
-    main.scrollIntoView();
-  });
   function setMenuOpen(open) {
     toggle.setAttribute('aria-expanded', open);
     nav.classList.toggle('open', open);
