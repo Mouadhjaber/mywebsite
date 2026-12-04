@@ -198,6 +198,30 @@ img { display:block; max-width:100%; height:auto; }
   padding-block:92px;
 }
 
+.proof-points {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  border-block:1px solid var(--line);
+  gap:28px;
+  padding-block:22px;
+}
+
+.proof-points article {
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+
+.proof-points strong {
+  color:var(--accent);
+  font-size:1.1rem;
+}
+
+.proof-points span {
+  color:var(--muted);
+  font-size:.84rem;
+}
+
 .eyebrow {
   align-items:center;
   color:var(--accent);
@@ -1285,6 +1309,10 @@ html[dir="rtl"] .hero-card::before { left:18px; right:auto; }
   .hero {
     min-height:auto;
     padding-block:72px;
+  }
+  .proof-points {
+    grid-template-columns:1fr;
+    gap:14px;
   }
   .hero-card {
     max-width:480px;
