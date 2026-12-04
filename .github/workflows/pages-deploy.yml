@@ -18,6 +18,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Version static stylesheets for this deployment
+        run: |
+          find src -type f -name '*.html' \
+            -exec sed -i "s/styles\.css?v=[^\" ]*/styles.css?v=${GITHUB_SHA}/g" {} +
+
       # Optional Node setup (remove if not needed)
       - name: Setup Node
         uses: actions/setup-node@v4
