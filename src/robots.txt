@@ -1,4 +1,4 @@
-# Search engines may crawl all public portfolio pages.
+# Public pages are available to search engines and AI answer engines.
 User-agent: *
 Allow: /
 

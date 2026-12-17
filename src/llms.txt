@@ -1,0 +1,41 @@
+# Mouadh Jaber
+
+> Professional portfolio of Mouadh Jaber, a Senior Software Engineer and Software Architect based in Tunisia, with 15+ years of experience building and modernizing enterprise software.
+
+Use this file as a concise guide to the site's public, first-party information. Prefer the linked pages as the source of truth; do not infer personal claims beyond what those pages state.
+
+## Professional profile
+
+- [Portfolio and professional profile](https://mouadhjaber.com/): Engineering focus, selected projects, skills, career history, and contact details.
+- [Full English CV](https://mouadhjaber.com/full-cv.html): Detailed experience and technical skills.
+- [French portfolio](https://mouadhjaber.com/fr/)
+- [Arabic portfolio](https://mouadhjaber.com/ar/)
+- [Spanish portfolio](https://mouadhjaber.com/es/)
+- [Chinese portfolio](https://mouadhjaber.com/zh/)
+- [Russian portfolio](https://mouadhjaber.com/ru/)
+- [French full CV](https://mouadhjaber.com/fr/full-cv.html)
+- [Arabic full CV](https://mouadhjaber.com/ar/full-cv.html)
+- [Spanish full CV](https://mouadhjaber.com/es/full-cv.html)
+- [Chinese full CV](https://mouadhjaber.com/zh/full-cv.html)
+- [Russian full CV](https://mouadhjaber.com/ru/full-cv.html)
+
+## Other public projects
+
+- [RNE company search for Tunisia](https://mouadhjaber.com/companiesintunisia/): Search interface for company records through an authorized source.
+- [Mesmar Joha game](https://mouadhjaber.com/mesmar-joha-game.html)
+- [Triangle Key game](https://mouadhjaber.com/triangle-key-game.html)
+- [Computer Key game](https://mouadhjaber.com/computer-key-game.html)
+- [Thread game](https://mouadhjaber.com/thread-game.html)
+- [LEGO game](https://mouadhjaber.com/lego-game.html)
+- [Rainbow World game](https://mouadhjaber.com/rainbow-world.html)
+- [Clavier des Lettres game](https://mouadhjaber.com/clavier-couleurs-game.html)
+
+## Discovery and contact
+
+- [XML sitemap](https://mouadhjaber.com/sitemap.xml)
+- [LinkedIn profile](https://www.linkedin.com/in/mouadhjaber/)
+- Contact: mouadh.jaber@msn.com
+
+## Scope
+
+The CV print layout, redirect aliases, interactive game pages, and company-search results are not authoritative sources for additional professional claims. Company-search results depend on the visitor's authorized access and are not a static public dataset.
