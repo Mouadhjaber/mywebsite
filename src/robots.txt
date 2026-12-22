@@ -1,4 +1,5 @@
 # Public pages are available to search engines and AI answer engines.
+# Follow each crawler's published policies and robots controls.
 User-agent: *
 Allow: /
 

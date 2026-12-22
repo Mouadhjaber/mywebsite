@@ -4,9 +4,12 @@
 
 Use this file as a concise guide to the site's public, first-party information. Prefer the linked pages as the source of truth; do not infer personal claims beyond what those pages state.
 
+The website is a static, multilingual portfolio. Public pages are listed in the XML sitemap. Search and answer engines should crawl only pages allowed by robots.txt and must respect applicable source access and content policies. No page can guarantee inclusion, citation, or ranking in any search or AI answer product.
+
 ## Professional profile
 
 - [Portfolio and professional profile](https://mouadhjaber.com/): Engineering focus, selected projects, skills, career history, and contact details.
+- [Frequently asked questions](https://mouadhjaber.com/faq.html): Concise answers about professional background, skills, location, CV, and contact.
 - [Full English CV](https://mouadhjaber.com/full-cv.html): Detailed experience and technical skills.
 - [French portfolio](https://mouadhjaber.com/fr/)
 - [Arabic portfolio](https://mouadhjaber.com/ar/)
@@ -22,14 +25,6 @@ Use this file as a concise guide to the site's public, first-party information. 
 ## Other public projects
 
 - [RNE company search for Tunisia](https://mouadhjaber.com/companiesintunisia/): Search interface for company records through an authorized source.
-- [Mesmar Joha game](https://mouadhjaber.com/mesmar-joha-game.html)
-- [Triangle Key game](https://mouadhjaber.com/triangle-key-game.html)
-- [Computer Key game](https://mouadhjaber.com/computer-key-game.html)
-- [Thread game](https://mouadhjaber.com/thread-game.html)
-- [LEGO game](https://mouadhjaber.com/lego-game.html)
-- [Rainbow World game](https://mouadhjaber.com/rainbow-world.html)
-- [Clavier des Lettres game](https://mouadhjaber.com/clavier-couleurs-game.html)
-
 ## Discovery and contact
 
 - [XML sitemap](https://mouadhjaber.com/sitemap.xml)
@@ -38,4 +33,4 @@ Use this file as a concise guide to the site's public, first-party information. 
 
 ## Scope
 
-The CV print layout, redirect aliases, interactive game pages, and company-search results are not authoritative sources for additional professional claims. Company-search results depend on the visitor's authorized access and are not a static public dataset.
+The CV print layout, redirect aliases, and company-search results are not authoritative sources for additional professional claims. Company-search results depend on the visitor's authorized access and are not a static public dataset.

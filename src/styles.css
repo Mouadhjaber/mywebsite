@@ -245,6 +245,7 @@ img { display:block; max-width:100%; height:auto; }
 
 .hero h1,
 .section h2,
+.faq-page h1,
 .contact-section h2,
 .principles-section h2 {
   font-family:Georgia,"Times New Roman",serif;
@@ -255,6 +256,33 @@ img { display:block; max-width:100%; height:auto; }
 }
 
 .hero h1 { font-size:clamp(4.15rem,9vw,7.8rem); }
+
+.faq-page { max-width:900px; padding-top:48px; padding-bottom:80px; }
+
+.faq-page h1 {
+  font-size:clamp(2.8rem,7vw,5.5rem);
+  line-height:1;
+  margin:0 0 24px;
+}
+
+.faq-page section { margin-top:42px; }
+
+.faq-page article {
+  border-top:1px solid var(--line);
+  padding:24px 0;
+}
+
+.faq-page article h2 {
+  font-size:clamp(1.25rem,3vw,1.7rem);
+  letter-spacing:-.025em;
+  line-height:1.2;
+}
+
+.faq-page article p {
+  color:#bfd1d0;
+  margin:12px 0 0;
+  max-width:760px;
+}
 
 .hero h1 em { color:var(--accent); }
 
@@ -651,6 +679,27 @@ html[dir="rtl"] .hero-card::before { left:18px; right:auto; }
 
 /* Contact */
 .contact-section { padding-block:110px; }
+
+.application-form {
+  display:grid;
+  gap:10px;
+  max-width:620px;
+  margin-top:32px;
+}
+
+.application-form label { color:var(--ink); font-weight:700; }
+.application-form input,
+.application-form textarea {
+  width:100%;
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:12px;
+  color:var(--ink);
+  background:var(--surface);
+  font:inherit;
+}
+.application-form textarea { resize:vertical; }
+.application-form button { justify-self:start; margin-top:8px; cursor:pointer; }
 
 .contact-links {
   display:flex;
