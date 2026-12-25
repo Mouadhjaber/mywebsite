@@ -17,6 +17,32 @@
   <link rel="alternate" hreflang="zh" href="https://mouadhjaber.com/zh/">
   <link rel="alternate" hreflang="ru" href="https://mouadhjaber.com/ru/">
   <link rel="alternate" hreflang="x-default" href="https://mouadhjaber.com/">
+  <script>
+    (function () {
+      var path = window.location.pathname.replace(/\/+$/, "") || "/";
+      if (path !== "/" || new URLSearchParams(window.location.search).has("lang")) return;
+
+      var storedLanguage = "";
+      try {
+        storedLanguage = localStorage.getItem("site-language") || "";
+      } catch (_) {}
+      if (storedLanguage) return;
+
+      var languages = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ""];
+      var preferred = languages.map(function (value) {
+        return value.toLowerCase();
+      });
+      var target = preferred.some(function (value) {
+        return value === "ar-tn" || value.indexOf("-tn") !== -1;
+      }) ? "/ar/" : preferred.some(function (value) {
+        return value === "fr" || value.indexOf("fr-") === 0;
+      }) ? "/fr/" : "/";
+
+      if (target !== "/") window.location.replace(target);
+    }());
+  </script>
   <link rel="me" href="https://www.linkedin.com/in/mouadhjaber/">
   <link rel="icon" href="/assets/profile.jpg">
   <link rel="apple-touch-icon" href="/assets/profile.jpg">
