@@ -24,9 +24,15 @@
 
       var storedLanguage = "";
       try {
-        storedLanguage = localStorage.getItem("site-language") || "";
+        storedLanguage = localStorage.getItem("site-language") || localStorage.getItem("lang") || "";
       } catch (_) {}
-      if (storedLanguage) return;
+      if (storedLanguage) {
+        var savedTarget = storedLanguage.toLowerCase().indexOf("fr") === 0 ? "/fr/"
+          : storedLanguage.toLowerCase().indexOf("ar") === 0 ? "/ar/"
+          : "/";
+        if (savedTarget !== "/") window.location.replace(savedTarget);
+        return;
+      }
 
       var languages = navigator.languages && navigator.languages.length
         ? navigator.languages
@@ -35,10 +41,10 @@
         return value.toLowerCase();
       });
       var target = preferred.some(function (value) {
-        return value === "ar-tn" || value.indexOf("-tn") !== -1;
-      }) ? "/ar/" : preferred.some(function (value) {
         return value === "fr" || value.indexOf("fr-") === 0;
-      }) ? "/fr/" : "/";
+      }) ? "/fr/" : preferred.some(function (value) {
+        return value === "ar-tn" || value.indexOf("-tn") !== -1;
+      }) ? "/ar/" : "/";
 
       if (target !== "/") window.location.replace(target);
     }());

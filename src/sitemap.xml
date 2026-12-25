@@ -78,10 +78,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mouadhjaber.com/full-cv.html"/>
   </url>
   <url>
-    <loc>https://mouadhjaber.com/faq.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
     <loc>https://mouadhjaber.com/fr/full-cv.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mouadhjaber.com/full-cv.html"/>
@@ -135,6 +131,10 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://mouadhjaber.com/zh/full-cv.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://mouadhjaber.com/ru/full-cv.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mouadhjaber.com/full-cv.html"/>
+  </url>
+  <url>
+    <loc>https://mouadhjaber.com/faq.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mouadhjaber.com/companiesintunisia/</loc>
